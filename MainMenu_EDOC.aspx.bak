@@ -1,0 +1,83 @@
+﻿<%@ Page Title="" Language="vb" AutoEventWireup="false" MasterPageFile="~/SiteLoadingBay.Master" CodeBehind="MainMenu_EDOC.aspx.vb" Inherits="mbs.MainMenu_EDOC" %>
+
+<%@ Register Assembly="DevExpress.Web.v18.1, Version=18.1.12.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+      
+    <div style="padding:10px;">
+        
+        <div>
+            <dx:ASPxLabel ID="lblScreenNbr" runat="server" Text="" Visible="false">
+            </dx:ASPxLabel>
+            <dx:ASPxLabel ID="lblUserID" runat="server" Text="lblUserID" Visible="false">
+            </dx:ASPxLabel>
+            <dx:ASPxLabel ID="lblIP" runat="server" Text="lblIP" Visible="false">
+            </dx:ASPxLabel>
+            <dx:ASPxLabel ID="lblErrMsg" runat="server" Text="lblErrMsg" Visible="false">
+            </dx:ASPxLabel>
+        </div>
+
+        <div style="margin-left:auto;margin-right:auto;text-align:center;">
+            <dx:ASPxLabel ID="ASPxLabel1" runat="server" Text="E-DOCUMENT MENU" Font-Bold="true" Theme="MetropolisBlue">
+            </dx:ASPxLabel>
+        </div>
+        <div>&nbsp;</div>
+
+        <div style="width:100%;margin:auto;">
+            <table style="margin:auto;">
+                <tr>
+                    <td>
+                        <dx:ASPxButton ID="btnIncomingCont" runat="server" Text="INCOMING CONTAINER CHECKLIST" 
+                            Theme="MetropolisBlue" Width="150px" Height="40px">
+                        </dx:ASPxButton>
+                    </td>
+                    <td>&nbsp;</td>
+                    <td>
+                        <dx:ASPxButton ID="btnOutgoingCont" runat="server" Text="OUTGOING CONTAINER CHECKLIST" Theme="MetropolisBlue" 
+                            Width="150px" Height="40px">
+                        </dx:ASPxButton>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <dx:ASPxButton ID="btnRequirement" runat="server" Text="SHIPMENT REQUIREMENT" 
+                            Theme="MetropolisBlue" Width="207px" Height="40px">
+                        </dx:ASPxButton>
+                    </td>
+                    <td>&nbsp;</td>
+                    <td>
+                        <dx:ASPxButton ID="btnReserveForLoadingBay" runat="server" Text="RESERVE FOR L/BAY" Theme="MetropolisBlue" 
+                            Width="150px" Height="40px" Visible="false">
+                        </dx:ASPxButton>
+                    </td>
+                </tr>
+                <%--<tr>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                    <td>&nbsp;</td>
+                </tr>--%>                <%--<tr>
+                    <td>
+                        <dx:ASPxButton ID="btnInquiry" runat="server" Text="INQUIRY" Theme="MetropolisBlue" 
+                            Width="130px" Height="40px">
+                        </dx:ASPxButton>
+                    </td>
+                    <td>&nbsp;</td>
+                    <td>
+                        <dx:ASPxButton ID="btnWarehouse" runat="server" Text="WAREHOUSE" Theme="MetropolisBlue" 
+                            Width="130px" Height="40px">
+                        </dx:ASPxButton>
+                    </td>
+                </tr>--%>
+            </table>
+        </div>
+
+        <div>&nbsp;</div>
+
+        <div style="width:100%;margin:auto;">
+            <dx:ASPxButton ID="btnLBMenu" runat="server" Text="LB MENU" Theme="MetropolisBlue" Width="100">
+            </dx:ASPxButton>
+        </div>
+    </div>
+
+</asp:Content>

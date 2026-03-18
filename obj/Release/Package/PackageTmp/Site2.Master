@@ -1,0 +1,70 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Site2.master.vb" Inherits="vms.Site2" %>
+
+<%@ Register Assembly="DevExpress.Web.v24.1, Version=24.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a"
+    Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>vms</title>
+    <meta name="viewport" content="width=device-width, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <dx:ASPxPanel id="TopPanel" runat="server" fixedposition="WindowTop" BackColor="AliceBlue"
+                fixedpositionoverlap="true" Theme="Metropolis" BorderBottom-BorderColor="BlueViolet">
+                <PanelCollection>
+
+                    <dx:PanelContent ID="PanelContent1" runat="server" SupportsDisabledAttribute="True">
+                        <div style="text-align:center;">
+                            <table width="100%">
+                                <tr>
+                                    <td style="width:30%;"></td>
+                                    <td>
+                                        <dx:ASPxLabel ID="ASPxLabel3" runat="server" Text="vms" Font-Bold="True" 
+                                            Font-Names="Segoe UI" Font-Size="Large">
+                                        </dx:ASPxLabel>
+                                    </td>
+                                    <td style="width:30%; text-align:right;">
+                                        <dx:ASPxLabel ID="ASPxLabel1" runat="server" Text="User ID: " 
+                                            Theme="Metropolis" Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="lblUserID" runat="server" Text="" Theme="Metropolis" 
+                                            Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        &nbsp;&nbsp;
+                                        [<dx:ASPxHyperLink ID="linkLogOut" runat="server" Text="Log Out" 
+                                            NavigateUrl="~/Default.aspx" Theme="Metropolis" Font-Names="Segoe UI">
+                                        </dx:ASPxHyperLink>]
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                        </div>  
+                        
+                    </dx:PanelContent>
+                </PanelCollection>
+            </dx:ASPxPanel>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+
+            </asp:ContentPlaceHolder>
+        </div>
+        <div>&nbsp;</div>
+        <hr />
+        <dx:ASPxLabel ID="txtVersion" runat="server" Text="" Font-Bold="True" 
+            Font-Names="Segoe UI" Font-Size="Smaller">
+        </dx:ASPxLabel>
+        <dx:ASPxLabel ID="lblIPAddress" runat="server" Text="" Font-Bold="True" 
+            Font-Names="Segoe UI" Font-Size="Smaller">
+        </dx:ASPxLabel>
+
+    </form>
+</body>
+</html>

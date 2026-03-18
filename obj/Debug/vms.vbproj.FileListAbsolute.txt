@@ -1,0 +1,432 @@
+C:\Users\ahmad.farid\Source Code\VMS\bin\vms.dll.config
+C:\Users\ahmad.farid\Source Code\VMS\bin\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\vms.pdb
+C:\Users\ahmad.farid\Source Code\VMS\bin\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Charts.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.CodeParser.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Data.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.DataAccess.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Office.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Pdf.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.PivotGrid.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Printing.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.RichEdit.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.RichEdit.v18.2.Export.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Sparkline.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Web.ASPxThemes.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Web.Resources.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Web.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Xpo.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraCharts.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraGauges.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.Web.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.Web.WebForms.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Images.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Data.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.DataAccess.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Pdf.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.PivotGrid.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Printing.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Office.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.RichEdit.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Sparkline.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Web.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.Xpo.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraCharts.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraGauges.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.Web.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\DevExpress.XtraReports.v18.2.Web.WebForms.xml
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\de\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\es\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ja\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\bin\ru\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.Resources.resources
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.dll.licenses
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.vbproj.CopyComplete
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS\obj\Debug\vms.pdb
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\vms.dll.config
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\vms.pdb
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Charts.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.CodeParser.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Data.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.DataAccess.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Office.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Pdf.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.PivotGrid.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Printing.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.RichEdit.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.RichEdit.v18.2.Export.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Sparkline.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Web.ASPxThemes.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Web.Resources.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Web.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Xpo.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraCharts.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraGauges.v18.2.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.Web.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.Web.WebForms.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Images.v18.2.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Data.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.DataAccess.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Pdf.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.PivotGrid.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Printing.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Office.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.RichEdit.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Sparkline.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Web.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.Xpo.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraCharts.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraGauges.v18.2.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.Web.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\DevExpress.XtraReports.v18.2.Web.WebForms.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Data.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.DataAccess.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Pdf.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.PivotGrid.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Printing.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Office.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.RichEdit.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Sparkline.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Web.Resources.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Web.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.Xpo.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.XtraCharts.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.XtraGauges.v18.2.Core.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.XtraReports.v18.2.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\de\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\es\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ja\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\bin\ru\DevExpress.XtraReports.v18.2.Web.resources.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.Resources.resources
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.dll.licenses
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.vbproj.CopyComplete
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS - Copy\obj\Debug\vms.pdb
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\vms.dll.config
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\vms.pdb
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Charts.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.CodeParser.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Data.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.DataAccess.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Drawing.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Office.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.PivotGrid.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Printing.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Export.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Sparkline.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Web.ASPxThemes.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Web.Resources.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Web.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Xpo.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraCharts.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraGauges.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.WebForms.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Drawing.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.DataVisualization.v24.1.Core.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Charts.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Drawing.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Data.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.DataAccess.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.PivotGrid.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Printing.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Office.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Sparkline.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Web.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Xpo.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraCharts.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraGauges.v24.1.Core.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.WebForms.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Drawing.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.vbproj.AssemblyReference.cache
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.Resources.resources
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.dll.licenses
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.vbproj.Up2Date
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.dll
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.xml
+C:\Users\ahmad.farid\Source Code\VMS\VMS-Dev24\obj\Debug\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.vbproj.AssemblyReference.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.Resources.resources
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.dll.licenses
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\vms.dll.config
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Charts.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.CodeParser.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Data.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.DataAccess.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Drawing.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Office.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.PivotGrid.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Printing.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Export.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Sparkline.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Web.ASPxThemes.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Web.Resources.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Web.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Xpo.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraCharts.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraGauges.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.WebForms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Drawing.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.DataVisualization.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Charts.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Drawing.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Data.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.DataAccess.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.PivotGrid.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Printing.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Office.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.RichEdit.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Sparkline.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Web.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Xpo.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraCharts.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraGauges.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.XtraReports.v24.1.Web.WebForms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\bin\DevExpress.Pdf.v24.1.Drawing.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24\obj\Debug\vms.vbproj.Up2Date
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\vms.dll.config
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Charts.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.CodeParser.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Data.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.DataAccess.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Drawing.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Office.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Pdf.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.PivotGrid.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Printing.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.RichEdit.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.RichEdit.v24.1.Export.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Sparkline.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Web.ASPxThemes.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Web.Resources.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Web.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Xpo.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraCharts.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraGauges.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.Web.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.Web.WebForms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Pdf.v24.1.Drawing.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.DataVisualization.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Charts.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Drawing.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Data.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.DataAccess.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Pdf.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.PivotGrid.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Printing.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Office.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.RichEdit.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Sparkline.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Web.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Xpo.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraCharts.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraGauges.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.Web.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.XtraReports.v24.1.Web.WebForms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\bin\DevExpress.Pdf.v24.1.Drawing.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.vbproj.AssemblyReference.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.Resources.resources
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.dll.licenses
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.vbproj.Up2Date
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24 250121\obj\Debug\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\vms.dll.config
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\vms.pdb
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Charts.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.CodeParser.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Data.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.DataAccess.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Drawing.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Office.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Pdf.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.PivotGrid.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Printing.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.RichEdit.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.RichEdit.v24.1.Export.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Sparkline.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Web.ASPxThemes.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Web.Resources.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Web.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Xpo.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraCharts.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraGauges.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.Web.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.Web.WebForms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Pdf.v24.1.Drawing.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.DataVisualization.v24.1.Core.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Charts.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Drawing.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Data.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.DataAccess.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Pdf.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.PivotGrid.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Printing.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Office.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.RichEdit.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Sparkline.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Web.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Xpo.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraCharts.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraGauges.v24.1.Core.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.Web.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.XtraReports.v24.1.Web.WebForms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\bin\DevExpress.Pdf.v24.1.Drawing.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.vbproj.AssemblyReference.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.Resources.resources
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.vbproj.GenerateResource.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.dll.licenses
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.vbproj.CoreCompileInputs.cache
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.vbproj.Up2Date
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.dll
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.xml
+C:\Users\Farid (IT)\Documents\NAG-Software\VMS v24\VMS-Dev24-TEST\obj\Debug\vms.pdb

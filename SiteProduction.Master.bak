@@ -1,0 +1,97 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="SiteProduction.master.vb" Inherits="mbs.SiteProduction" %>
+
+<%@ Register Assembly="DevExpress.Web.v18.1, Version=18.1.12.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>MBS~PRODUCTION</title>
+    <meta name="viewport" content="width=device-width, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script type="text/javascript">
+        function onClick(s, e) {
+            window.location.href = "../MainMenu.aspx";
+        }
+    </script>
+
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div>
+            <dx:ASPxPanel id="TopPanel" runat="server" fixedposition="WindowTop" BackColor="AliceBlue"
+                fixedpositionoverlap="true" Theme="Metropolis" BorderBottom-BorderColor="BlueViolet">
+                <PanelCollection>
+                    
+                    <dx:PanelContent ID="PanelContent1" runat="server" SupportsDisabledAttribute="True">
+
+                        <div>
+                            <dx:ASPxLabel ID="ASPxLabel2" runat="server" Text="Production Module" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Small">
+                                <ClientSideEvents Click="onClick" />
+                            </dx:ASPxLabel> | 
+                            <dx:ASPxLabel ID="txtScreenNbr" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxLabel> | 
+                            <dx:ASPxLabel ID="txtVersion" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxLabel> | 
+                            <dx:ASPxLabel ID="lblIPAddress" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxLabel> |
+                            <dx:ASPxLabel ID="ASPxLabel1" runat="server" Text="UID: " Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxLabel>
+                            <dx:ASPxLabel ID="lblUserID" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxLabel>
+                            [<dx:ASPxHyperLink ID="linkLogOut" runat="server" Text="Log Out" NavigateUrl="~/Default.aspx" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+                            </dx:ASPxHyperLink>]
+                        </div>
+
+
+
+                        <%--<div>
+                            <table style="width:100%">
+                                <tr>
+                                    <td style="width:60%">
+                                        <dx:ASPxLabel ID="ASPxLabel2" runat="server" Text="Production Module" Font-Bold="True" 
+                                            Font-Names="Segoe UI" Font-Size="Small">
+                                            <ClientSideEvents Click="onClick" />
+                                        </dx:ASPxLabel>
+                                    </td>
+                                    <td style="width:40%; text-align:right;">
+                                        <dx:ASPxLabel ID="ASPxLabel1" runat="server" Text="User ID: " 
+                                            Theme="Metropolis" Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="lblUserID" runat="server" Text="" Theme="Metropolis" 
+                                            Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        &nbsp;&nbsp;
+                                        [<dx:ASPxHyperLink ID="linkLogOut" runat="server" Text="Log Out" 
+                                            NavigateUrl="~/Default.aspx" Theme="Metropolis" Font-Names="Segoe UI">
+                                        </dx:ASPxHyperLink>]
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>  --%>
+                        
+                    </dx:PanelContent>
+                </PanelCollection>
+            </dx:ASPxPanel>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <%--<div>&nbsp;</div>
+        <hr />
+        <dx:ASPxLabel ID="txtScreenNbr" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+        </dx:ASPxLabel> | 
+        <dx:ASPxLabel ID="txtVersion" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+        </dx:ASPxLabel> | 
+        <dx:ASPxLabel ID="lblIPAddress" runat="server" Text="" Font-Bold="True" Font-Names="Segoe UI" Font-Size="Smaller">
+        </dx:ASPxLabel>--%>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+This file is used by the publish/package process of your Web project. You can customize the behavior of this process
+by editing this MSBuild file. In order to learn more about this please visit https://go.microsoft.com/fwlink/?LinkID=208121. 
+-->
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <_PublishTargetUrl>C:\Users\Farid (IT)\Documents\NAG-Software\TEMP</_PublishTargetUrl>
+    <History>True|2025-07-28T01:26:46.8740170Z||;True|2025-07-28T09:16:38.1866091+08:00||;True|2025-03-10T11:09:20.9087942+08:00||;True|2025-03-06T10:38:07.9176055+08:00||;True|2025-02-25T16:59:05.8838926+08:00||;True|2025-02-24T16:18:51.2142199+08:00||;True|2025-02-24T12:11:12.1261276+08:00||;True|2025-02-24T11:39:56.9449278+08:00||;False|2025-02-24T11:37:17.1613725+08:00||;False|2025-02-24T11:34:53.7096818+08:00||;True|2024-11-06T17:42:40.5262389+08:00||;True|2024-11-06T17:38:21.8701509+08:00||;True|2024-11-04T12:42:59.4319121+08:00||;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <File Include="Account/ChangePassword.aspx">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Account/ChangePasswordSuccess.aspx">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Account/Login.aspx">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Account/Register.aspx">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Account/Web.config">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Data.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.DataAccess.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Office.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Pdf.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.PivotGrid.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Printing.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.RichEdit.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Sparkline.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Web.Resources.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Web.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.Xpo.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.XtraCharts.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.XtraGauges.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.XtraReports.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/de/DevExpress.XtraReports.v18.2.Web.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Charts.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Charts.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:06</publishTime>
+    </File>
+    <File Include="bin/DevExpress.CodeParser.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.CodeParser.v24.1.dll">
+      <publishTime>01/07/2025 10:08:45</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Data.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Data.v24.1.dll">
+      <publishTime>01/07/2025 10:08:48</publishTime>
+    </File>
+    <File Include="bin/DevExpress.DataAccess.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.DataAccess.v24.1.dll">
+      <publishTime>01/07/2025 10:08:48</publishTime>
+    </File>
+    <File Include="bin/DevExpress.DataVisualization.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:08:48</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Drawing.v24.1.dll">
+      <publishTime>01/07/2025 10:08:50</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Images.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Office.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Office.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:01</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Pdf.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Pdf.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:01</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Pdf.v24.1.Drawing.dll">
+      <publishTime>01/07/2025 10:09:01</publishTime>
+    </File>
+    <File Include="bin/DevExpress.PivotGrid.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.PivotGrid.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:08</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Printing.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Printing.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:01</publishTime>
+    </File>
+    <File Include="bin/DevExpress.RichEdit.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.RichEdit.v18.2.Export.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.RichEdit.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:09</publishTime>
+    </File>
+    <File Include="bin/DevExpress.RichEdit.v24.1.Export.dll">
+      <publishTime>01/07/2025 10:09:09</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Sparkline.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Sparkline.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:01</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.ASPxThemes.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.ASPxThemes.v24.1.dll">
+      <publishTime>01/07/2025 10:08:42</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.Resources.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.Resources.v24.1.dll">
+      <publishTime>01/07/2025 10:09:03</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Web.v24.1.dll">
+      <publishTime>01/07/2025 10:08:41</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Xpo.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.Xpo.v24.1.dll">
+      <publishTime>01/07/2025 10:09:06</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraCharts.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraCharts.v24.1.dll">
+      <publishTime>01/07/2025 10:09:06</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraGauges.v18.2.Core.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraGauges.v24.1.Core.dll">
+      <publishTime>01/07/2025 10:09:08</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v18.2.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v18.2.Web.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v18.2.Web.WebForms.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v24.1.dll">
+      <publishTime>01/07/2025 10:09:08</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v24.1.Web.dll">
+      <publishTime>01/07/2025 10:09:08</publishTime>
+    </File>
+    <File Include="bin/DevExpress.XtraReports.v24.1.Web.WebForms.dll">
+      <publishTime>01/07/2025 10:09:08</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Data.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.DataAccess.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Office.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Pdf.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.PivotGrid.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Printing.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.RichEdit.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Sparkline.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Web.Resources.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Web.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.Xpo.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.XtraCharts.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.XtraGauges.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.XtraReports.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/es/DevExpress.XtraReports.v18.2.Web.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Data.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.DataAccess.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Office.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Pdf.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.PivotGrid.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Printing.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.RichEdit.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Sparkline.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Web.Resources.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Web.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.Xpo.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.XtraCharts.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.XtraGauges.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.XtraReports.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ja/DevExpress.XtraReports.v18.2.Web.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Data.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.DataAccess.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Office.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Pdf.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.PivotGrid.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Printing.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.RichEdit.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Sparkline.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Web.Resources.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Web.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.Xpo.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.XtraCharts.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.XtraGauges.v18.2.Core.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.XtraReports.v18.2.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/ru/DevExpress.XtraReports.v18.2.Web.resources.dll">
+      <publishTime>01/01/0001 00:00:00</publishTime>
+    </File>
+    <File Include="bin/vms.dll">
+      <publishTime>07/28/2025 09:16:37</publishTime>
+    </File>
+    <File Include="bin/vms.pdb">
+      <publishTime>07/28/2025 09:16:37</publishTime>
+    </File>
+    <File Include="bin/vms.xml">
+      <publishTime>07/28/2025 09:16:37</publishTime>
+    </File>
+    <File Include="bin/wagRegister.dll">
+      <publishTime>07/08/2024 16:42:53</publishTime>
+    </File>
+    <File Include="Default.aspx">
+      <publishTime>01/20/2025 16:10:36</publishTime>
+    </File>
+    <File Include="Global.asax">
+      <publishTime>07/16/2024 08:58:40</publishTime>
+    </File>
+    <File Include="Images/button/add_rec1.png">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Images/button/remove_rec1.png">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Images/logo/wag_logo.png">
+      <publishTime>05/16/2024 16:21:37</publishTime>
+    </File>
+    <File Include="MainMenu.aspx">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="pvList/pv_ReprocessOption.xml">
+      <publishTime>07/08/2024 16:42:54</publishTime>
+    </File>
+    <File Include="RPT/EDOC_ReportPrint.aspx">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.4.1-vsdoc.js">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.4.1.js">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Scripts/jquery-1.4.1.min.js">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Site1.Master">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="Site2.Master">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="SiteOther.Master">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="Styles/Site.css">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Styles/VMS_Style.css">
+      <publishTime>07/08/2024 16:42:51</publishTime>
+    </File>
+    <File Include="Visitor.Master">
+      <publishTime>02/13/2025 11:42:07</publishTime>
+    </File>
+    <File Include="VSTR/Dashboard.aspx">
+      <publishTime>01/20/2025 14:56:21</publishTime>
+    </File>
+    <File Include="VSTR/Visitor_CheckIn.aspx">
+      <publishTime>03/10/2025 11:00:45</publishTime>
+    </File>
+    <File Include="VSTR/Visitor_CheckOut.aspx">
+      <publishTime>03/10/2025 11:00:45</publishTime>
+    </File>
+    <File Include="VSTR/Visitor_History.aspx">
+      <publishTime>07/28/2025 09:23:51</publishTime>
+    </File>
+    <File Include="VSTR/Visitor_Reg.aspx">
+      <publishTime>03/10/2025 11:00:45</publishTime>
+    </File>
+    <File Include="Web.config">
+      <publishTime>02/24/2025 11:39:56</publishTime>
+    </File>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,156 @@
+﻿<%@ Master Language="VB" AutoEventWireup="false" CodeBehind="Visitor.Master.vb" Inherits="vms.Visitor" %>
+
+<%@ Register Assembly="DevExpress.Web.v24.1, Version=24.1.4.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web" TagPrefix="dx" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <title>VMS~VISITOR</title>
+    <meta name="viewport" content="width=device-width, user-scalable=no, maximum-scale=1.0, minimum-scale=1.0" />
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <script type="text/javascript">
+        function onClick(s, e) {
+            window.location.href = "../../MainMenu.aspx";
+        }
+
+    </script>
+
+    <script  src="https://cdn.devexpress.com/22.2/js/dx.all.js"></script>
+
+    <style type="text/css">
+        .hoverButton {
+            background-color: white; /* Button background color */
+            color: black; /* Button text color */
+            border: none; /* Remove border */
+            padding: 10px 20px; /* Button padding */
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 13px; /* Adjust font size */
+            margin: 4px 2px;
+            cursor: pointer; /* Pointer cursor on hover */
+            border-radius: 15px; /* Adjust for desired roundness */
+            transition: background-color 0.3s ease; /* Smooth transition */
+        }
+
+            .hoverButton:hover {
+                background-color: #0056b3; /* Color when hovered */
+                color: white;
+            }
+    </style>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <%--<asp:UpdatePanel ID="UpdatePanel1" runat="server">
+            <ContentTemplate>
+                <dx:ASPxLabel ID="lblDateTime" runat="server" Text=""></dx:ASPxLabel>
+                <dx:ASPxTimer ID="Timer1" runat="server" Interval="10000" OnTick="Timer1_Tick"></dx:ASPxTimer>
+            </ContentTemplate>
+            <Triggers>
+                <asp:AsyncPostBackTrigger ControlID="Timer1" EventName="Tick" />
+            </Triggers>
+        </asp:UpdatePanel>--%>
+
+        <div>
+            <dx:ASPxPanel ID="TopPanel" runat="server" FixedPosition="WindowTop" BackColor="AliceBlue"
+                FixedPositionOverlap="true" Theme="Metropolis" BorderBottom-BorderColor="BlueViolet">
+                <PanelCollection>
+                    <dx:PanelContent ID="PanelContent1" runat="server" SupportsDisabledAttribute="True">
+                        <div>
+                            <table style="width: 100%">
+                                <tr>
+                                    <%--<td style="width: 40%; text-align: left;"></td>--%>
+                                    <td style="text-align: left;">
+                                        <dx:ASPxButton ID="btnDashboard" runat="server" Text="Dashboard" Theme="MetropolisBlue"
+                                            Width="100px" Height="40px" CssClass="custom-rounded-button" OnClick="btnDashboard_Click" Visible="false">
+                                        </dx:ASPxButton>
+                                    </td>
+                                    <td>&nbsp;</td>
+                                    <td style="text-align: left;">
+                                        <dx:ASPxButton ID="btnRegister" runat="server" Text="Register" Theme="MetropolisBlue"
+                                            Width="100px" Height="40px" CssClass="hoverButton" OnClick="btnRegister_Click">
+                                        </dx:ASPxButton>
+                                    </td>
+                                    <td>&nbsp;</td>
+                                    <td style="text-align: left;">
+                                        <dx:ASPxButton ID="btnCheckedIn" runat="server" Text="Check In" Theme="MetropolisBlue"
+                                            Width="100px" Height="40px" CssClass="hoverButton" OnClick="btnCheckedIn_Click">
+                                        </dx:ASPxButton>
+                                    </td>
+                                    <td>&nbsp;</td>
+                                    <td style="text-align: left;">
+                                        <dx:ASPxButton ID="btnCheckedOut" runat="server" Text="Check Out" Theme="MetropolisBlue"
+                                            Width="100px" Height="40px" CssClass="hoverButton" OnClick="btnCheckedOut_Click">
+                                        </dx:ASPxButton>
+                                    </td>
+                                    <td>&nbsp;</td>
+                                    <td style="text-align: left;">
+                                        <dx:ASPxButton ID="btnHistory" runat="server" Text="History" Theme="MetropolisBlue"
+                                            Width="100px" Height="40px" CssClass="hoverButton" OnClick="btnHistory_Click">
+                                        </dx:ASPxButton>
+                                    </td>
+                                    <td style="width: 80%; text-align: center;"></td>
+                                    <td style="width: 30%; text-align: right;">
+                                        <dx:ASPxLabel ID="txtScreenNbr" runat="server" Text="" Font-Names="Segoe UI" Visible="false">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="txtIPAddress" runat="server" Text="" Font-Names="Segoe UI" Visible="false">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="ASPxLabel3" runat="server" Text="User ID: " Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="txtEmpID" runat="server" Text="" Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        |
+                              <dx:ASPxLabel ID="txtTicketExpiration" runat="server" Text="Session expire: " Font-Names="Segoe UI" Theme="MetropolisBlue" Visible="false">
+                              </dx:ASPxLabel>
+                                        [<dx:ASPxHyperLink ID="linkLogOut" runat="server" Text="Log Out" NavigateUrl="~/Default.aspx" Theme="Metropolis" Font-Names="Segoe UI" Font-Bold="true">
+                                        </dx:ASPxHyperLink>
+                                        ]
+                                    </td>
+                                </tr>
+                            </table>
+                        </div>
+                    </dx:PanelContent>
+                </PanelCollection>
+            </dx:ASPxPanel>
+        </div>
+
+        <div>
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        <div>
+            <dx:ASPxPanel ID="BottomPanel" runat="server" FixedPosition="WindowBottom" BackColor="AliceBlue" FixedPositionOverlap="true" Theme="Metropolis" BorderBottom-BorderColor="BlueViolet">
+                <PanelCollection>
+                    <dx:PanelContent>
+                        <div>
+                            <table style="width: 100%">
+                                <tr>
+                                    <td style="width: 40%; text-align: left;">
+                                        <dx:ASPxLabel ID="txtVersion" runat="server" Text="" Font-Bold="true"
+                                            Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                        <dx:ASPxLabel ID="lblIPAddress" runat="server" Text="" Font-Bold="true"
+                                            Font-Names="Segoe UI">
+                                        </dx:ASPxLabel>
+                                    </td>
+                                    <td style="text-align: center;"></td>
+                                    <td style="width: 40%; text-align: right;"></td>
+                                </tr>
+                            </table>
+                        </div>
+                    </dx:PanelContent>
+                </PanelCollection>
+            </dx:ASPxPanel>
+        </div>
+        <div>
+            <dx:ASPxLabel ID="lblErrMsg" runat="server" Text="lblErrMsg" Visible="false" ForeColor="red">
+            </dx:ASPxLabel>
+        </div>
+    </form>
+</body>
+</html>
